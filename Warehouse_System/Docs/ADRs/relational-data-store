@@ -1,0 +1,22 @@
+## Context
+The system maintains related company, warehouse, route, item, supplier, and employee records. Data integrity is important because these records reference one another.
+
+## Decision
+Use a relational database as the authoritative data store.
+
+Use primary keys, foreign keys, unique constraints, transactions, and version-controlled schema migrations.
+
+The specific database engine will be selected based on existing project requirements.
+
+## Consequences
+- Referential integrity is enforced by the database.
+- Related writes can be committed transactionally.
+- Duplicate identifiers can be prevented.
+- Schema changes require migration planning and testing.
+
+## Alternatives Considered
+- **Document database:** Flexible document structures, but relational constraints require additional application-level handling.
+- **Unstructured file storage:** Suitable for simple imports or exports, but not the authoritative store for related operational records.
+
+## Review Conditions
+Revisit the decision if future integration or scaling requirements materially change the data architecture.

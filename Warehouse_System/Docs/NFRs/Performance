@@ -1,0 +1,27 @@
+# NFR-001: Performance
+
+## Status
+Proposed
+
+## Context
+The Warehouse System needs to respond quickly when users view inventory, search for items, manage orders, and access other features. Slow response times could make everyday warehouse operations less efficient.
+
+## Decision
+The system should meet the following performance expectations under normal operating conditions:
+- Pages should load within 3 seconds.
+- Search results should appear within 2 seconds.
+- Inventory updates should be processed without unnecessary delays.
+- The system should support multiple users accessing it at the same time.
+
+## Consequences
+- Users can complete tasks more efficiently.
+- Faster searches make inventory management easier.
+- Performance must be considered when designing database queries.
+- Performance testing will be needed to verify response times.
+
+## Alternatives Considered
+- **No performance targets:** Easier to implement initially, but could result in a slow application.
+- **Strict performance targets:** Could provide faster responses, but may require additional development and infrastructure.
+
+## Review Conditions
+Reconsider these requirements if the number of users, amount of inventory data, or system workload increases significantly.

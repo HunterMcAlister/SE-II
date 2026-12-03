@@ -1,0 +1,31 @@
+# NFR-004: Usability
+
+## Status
+Proposed
+
+## Context
+The Warehouse System will be used to manage several business operations, including inventory, employees, suppliers, warehouses, routes, and orders. Users need an interface that is easy to understand and navigate.
+
+## Decision
+The system should provide a consistent and understandable user experience by following these requirements:
+- Navigation should be consistent across system features.
+- Buttons, fields, and menus should use clear labels.
+- Forms should identify required fields.
+- Error messages should explain what needs to be corrected.
+- Confirmation should be required before important actions such as deleting or deactivating records.
+- Low inventory should be clearly identified.
+- Search and filtering should be available where appropriate.
+- Screens should follow a consistent visual design.
+
+## Consequences
+- Users can learn the system more easily.
+- Consistent screens reduce confusion.
+- UI designs should be reviewed across features.
+- Usability testing may identify areas that need improvement.
+
+## Alternatives Considered
+- **Separate designs for every feature:** Allows individual customization, but can make the system inconsistent.
+- **Consistent shared design:** Requires common design standards, but makes navigation and interaction easier to learn.
+
+## Review Conditions
+Reconsider these requirements if user feedback identifies navigation problems, confusing forms, or other usability issues.

@@ -1,0 +1,31 @@
+# NFR-002: Security
+
+## Status
+Proposed
+
+## Context
+The Warehouse System stores company information, employee information, inventory records, supplier information, and customer orders. Unauthorized access or changes could affect business operations and data privacy.
+
+## Decision
+The system should provide the following security protections:
+- Users must authenticate before accessing protected features.
+- Role-based permissions should control access to system features.
+- Only authorized users should be able to manage employee accounts.
+- Inventory changes must be restricted to authorized users.
+- Passwords must be stored using secure hashing.
+- User input must be validated to prevent invalid or harmful data.
+- Communication between the application and server should be secure.
+
+## Consequences
+- Sensitive information receives additional protection.
+- Users can only access features allowed by their permissions.
+- Authentication and authorization must be maintained.
+- Additional testing is needed to verify access restrictions.
+
+## Alternatives Considered
+- **No authentication:** Simpler to develop, but allows unauthorized access.
+- **Basic authentication only:** Provides login protection, but does not restrict access by user role.
+- **Role-based access control:** Requires additional development, but provides better control over system permissions.
+
+## Review Conditions
+Reconsider these requirements if the system begins storing more sensitive information or requires additional user roles and permissions.

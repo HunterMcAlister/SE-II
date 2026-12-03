@@ -1,0 +1,26 @@
+# ADR-001: Modular Monolith Architecture
+
+## Status
+Proposed
+
+## Context
+The Warehouse System contains related company, warehouse, route, item, supplier, and employee features. The project needs clear feature boundaries without unnecessary deployment complexity.
+
+## Decision
+Use a modular monolith for the initial design. Organize the application into feature modules that share an application API and database.
+
+Each module owns its business rules. Other modules access those rules through defined interfaces rather than bypassing them.
+
+## Consequences
+- Simpler development, testing, and deployment.
+- Easier transactions across related records.
+- Clearer separation of feature responsibilities.
+- The application must maintain module boundaries.
+- Independent deployment and scaling are not available per module.
+
+## Alternatives Considered
+- **Microservices:** More independent deployment, but adds infrastructure and communication complexity.
+- **Unstructured monolith:** Simple initially, but creates a greater risk of tightly coupled code.
+
+## Review Conditions
+Reconsider this decision if separate teams, independent scaling, or availability requirements justify splitting modules into services.

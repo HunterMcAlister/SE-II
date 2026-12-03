@@ -1,0 +1,31 @@
+# NFR-003: Reliability
+
+## Status
+Proposed
+
+## Context
+The Warehouse System manages inventory quantities, supplier orders, customer orders, and other important business records. Incorrect or missing information could disrupt warehouse operations.
+
+## Decision
+The system should maintain reliable and consistent data by following these requirements:
+- Saved information must remain available after the application restarts.
+- Inventory quantities must not become negative through invalid transactions.
+- Related database updates should be completed consistently.
+- The system should display understandable errors when operations fail.
+- Inventory changes should be recorded accurately.
+- Database backups should be maintained to support data recovery.
+- Duplicate transactions should be prevented when possible.
+
+## Consequences
+- Business records remain consistent.
+- Inventory quantities can be tracked more accurately.
+- Database transactions and error handling require additional attention.
+- Backup and recovery procedures must be established.
+
+## Alternatives Considered
+- **No backup or recovery process:** Easier initially, but increases the risk of permanent data loss.
+- **Manual data correction:** May fix individual problems, but is less reliable for maintaining consistent records.
+- **Automated backups and transaction handling:** Requires additional setup, but improves data protection and reliability.
+
+## Review Conditions
+Reconsider these requirements if the system begins handling more transactions or requires stricter availability and recovery expectations.
